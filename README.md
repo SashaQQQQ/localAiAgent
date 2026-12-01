@@ -9,3 +9,5 @@ Quick tutorial:
 When models are installed open deploy the repo.
 Repo represents the agent which is design to check x509 certificates and if needed, send the notification about upcoming expiry date (however to send the notification network connection is required).
 Just follow the instructions provided by the agent.
+
+Also program leaves the loggs of each session in a core folder.
