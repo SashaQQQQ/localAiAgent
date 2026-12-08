@@ -108,7 +108,7 @@ namespace localAiAgent
             {
                using var client = new MailKit.Net.Smtp.SmtpClient();
                await client.ConnectAsync("smtp.gmail.com", 587, SecureSocketOptions.StartTls);
-               await client.AuthenticateAsync("sasapasko821@gmail.com", "ecaypelhhowsvemy");
+               await client.AuthenticateAsync("your@email.com", "password");
                await client.SendAsync(sendRequest);
                await client.DisconnectAsync(true);
                 return $"Email sent to {adres}.";
